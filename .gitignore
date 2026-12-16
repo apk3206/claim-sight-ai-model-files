@@ -1,0 +1,42 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+
+# Nested unrelated repo & large binaries/archives
+hackerrank-orchestrate-june26/
+*.zip
+*.exe
+
+# Ultralytics training/eval scratch outputs & intermediate checkpoints
+runs/
+trained_models/**/epoch*.pt
+trained_models/*/train_v2/
+trained_models/*/train_v3_neg_hardened/
+trained_models/*/train_v4_multiclass/
+trained_models/*/train_v5_multiclass/
+
+# Multi-GB raw third-party datasets & large image splits (keep dataset.yaml schemas & trained_models/)
+/idd-20k-II/
+/vehicle identification dataset-20260710T151757Z-2-001/
+/archive/
+/car demage/
+/car demage 2/
+/cardemage 3/
+/numberplate/
+/Indian Vehicle- Bus.v1i.voc/
+/ocr/
+/dataset/*/images/
+/dataset/*/labels/
+/dataset/damage_severity_yolo/
+/dataset/uploaded_*.jpg
+*.cache
+
+# OS artifacts
+.DS_Store
+Thumbs.db

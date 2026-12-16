@@ -1,0 +1,12 @@
+path: d:\probleam\dataset\car_damage_yolo
+train: images/train
+val: images/val
+
+names:
+  0: body door demage
+  1: body broken
+  2: body wheel demage
+  3: body dent
+  4: glass broken
+  5: body lights demage
+  6: body screcth

@@ -1,0 +1,15 @@
+path: d:\probleam\dataset\indian_vehicles
+train: images/train
+val: images/val
+
+names:
+  0: auto
+  1: car
+  2: two_wheelers
+  3: tempo
+  4: bus
+  5: vehicle_truck
+  6: truck_tanker
+  7: tractor
+  8: concrete_mixer
+  9: bicycle

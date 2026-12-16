@@ -1,0 +1,59 @@
+[
+  {
+    "name": "XGBoost",
+    "threshold": 0.35,
+    "roc_auc": 0.8419436338718851,
+    "pr_auc": 0.24778943672442064,
+    "precision_fraud": 0.21613832853025935,
+    "recall_fraud": 0.40540540540540543,
+    "f1_fraud": 0.2819548872180451,
+    "mcc": 0.23414092878252904,
+    "specificity": 0.9061745429458434,
+    "balanced_accuracy": 0.6557899741756245,
+    "accuracy": 0.8761348897535668,
+    "confusion_matrix": {
+      "tn": 2627,
+      "fp": 272,
+      "fn": 110,
+      "tp": 75
+    }
+  },
+  {
+    "name": "LightGBM",
+    "threshold": 0.35,
+    "roc_auc": 0.839213894819276,
+    "pr_auc": 0.24196591618504135,
+    "precision_fraud": 0.21904761904761905,
+    "recall_fraud": 0.372972972972973,
+    "f1_fraud": 0.276,
+    "mcc": 0.22592317534879067,
+    "specificity": 0.9151431528113142,
+    "balanced_accuracy": 0.6440580628921436,
+    "accuracy": 0.8826199740596627,
+    "confusion_matrix": {
+      "tn": 2653,
+      "fp": 246,
+      "fn": 116,
+      "tp": 69
+    }
+  },
+  {
+    "name": "Ensemble",
+    "threshold": 0.35,
+    "roc_auc": 0.8416751349486775,
+    "pr_auc": 0.24621370299961393,
+    "precision_fraud": 0.22153846153846155,
+    "recall_fraud": 0.3891891891891892,
+    "f1_fraud": 0.2823529411764706,
+    "mcc": 0.23349685691904679,
+    "specificity": 0.9127285270783029,
+    "balanced_accuracy": 0.650958858133746,
+    "accuracy": 0.8813229571984436,
+    "confusion_matrix": {
+      "tn": 2646,
+      "fp": 253,
+      "fn": 113,
+      "tp": 72
+    }
+  }
+]

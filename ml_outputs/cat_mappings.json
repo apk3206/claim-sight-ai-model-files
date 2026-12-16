@@ -1,0 +1,66 @@
+{
+  "Make": {
+    "Accura": 0,
+    "BMW": 1,
+    "Chevrolet": 2,
+    "Dodge": 3,
+    "Ferrari": 4,
+    "Ford": 5,
+    "Honda": 6,
+    "Jaguar": 7,
+    "Lexus": 8,
+    "Mazda": 9,
+    "Mecedes": 10,
+    "Mercury": 11,
+    "Nisson": 12,
+    "Pontiac": 13,
+    "Porche": 14,
+    "Saab": 15,
+    "Saturn": 16,
+    "Toyota": 17,
+    "VW": 18
+  },
+  "AccidentArea": {
+    "Rural": 0,
+    "Urban": 1
+  },
+  "Fault": {
+    "Policy Holder": 0,
+    "Third Party": 1
+  },
+  "PolicyType": {
+    "Sedan - All Perils": 0,
+    "Sedan - Collision": 1,
+    "Sedan - Liability": 2,
+    "Sport - All Perils": 3,
+    "Sport - Collision": 4,
+    "Sport - Liability": 5,
+    "Utility - All Perils": 6,
+    "Utility - Collision": 7,
+    "Utility - Liability": 8
+  },
+  "VehicleCategory": {
+    "Sedan": 0,
+    "Sport": 1,
+    "Utility": 2
+  },
+  "AgentType": {
+    "External": 0,
+    "Internal": 1
+  },
+  "MaritalStatus": {
+    "Divorced": 0,
+    "Married": 1,
+    "Single": 2,
+    "Widow": 3
+  },
+  "BasePolicy": {
+    "All Perils": 0,
+    "Collision": 1,
+    "Liability": 2
+  },
+  "Sex": {
+    "Female": 0,
+    "Male": 1
+  }
+}
